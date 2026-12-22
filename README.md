@@ -2,6 +2,13 @@
 
 A five-page static website for a fictional Indian preschool in Indiranagar, Bengaluru.
 
+## Live site
+
+- Production: https://little-banyan.vercel.app
+- Repository: https://github.com/shubrat42/little-banyan-preschool
+
+Vercel serves the site as static files (`vercel.json` sets the Other preset and clean URLs, so `/about.html` is available at `/about`). Pushes to `main` deploy automatically. `server.js` is only for local development and is not used in production.
+
 ## Pages
 
 | Page | File |
